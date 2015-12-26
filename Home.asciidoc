@@ -1,2 +1,2 @@
 Welcome to the dynasys wiki!
-image::https://github.com/hahnburg/dynasys/blob/master/dynasysmacosx.png[Dynasys auf Mac OS X]
+image::https://github.com/hahnburg/dynasys/blob/master/dynasysmacosx.png[Dynasys on Mac OS X]

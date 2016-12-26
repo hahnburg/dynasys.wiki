@@ -1,7 +1,7 @@
 # **Welcome to the dynasys wiki!**
 
 ***
-download the newest (beta) for OS X here: [Dynasys 2.0.2 beta (OS X)](https://sites.google.com/site/dynasysosx/Dynasys%202.0.2%20beta%20osx.dmg)!!!: 
+download the newest (beta) for OS X here: [Dynasys 2.0.2 beta 2 (OS X)](https://sites.google.com/site/dynasysosx/dynasys%202.0.2%20beta2osx.zip)!!!: 
 ***
 ## what's new?
 

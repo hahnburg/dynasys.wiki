@@ -13,4 +13,7 @@ download the newest (beta) for OS X here: [Dynasys 2.0.2 beta 2 (OS X)](https://
 
  - fix input-control, refresh and multiselect boxes
 
+## compile yourself!
+- freepascal, Lazarus (IDE) http://wiki.freepascal.org/Installing_Lazarus_on_MacOS_X#Installation_from_disk_images
+
 [[https://sites.google.com/site/dynasysosx/dynasysosxbeta2.0.2.png|alt=Dynasys on Mac OS X]]
